@@ -169,7 +169,7 @@
 
 #### 官网：
 
-- [神行加速官网地址](https://spoo.me/cfz08P)
+- [神行加速官网地址](https://wuhan01.shenxingaff.com/#/?code=WUQMrgI8)
 - 7 折优惠券：`sx0077`（特惠年付版与终身不限时包除外）
 
 > **开业时间：** 2024.09  
@@ -219,7 +219,7 @@
 
 #### 官网：
 
-- [大佬云官网地址](https://spoo.me/U0hdCe)
+- [大佬云官网地址](https://fugui0077.dalaoyunaff.com/#/?code=Wpfk4XD5)
 - 7 折优惠券：`dly88`（限月付）
 
 > **开业时间：** 2022.04  
@@ -268,7 +268,7 @@
 
 #### 官网：
 
-- [榴莲云官网地址](https://spoo.me/tlQhjL)
+- [榴莲云官网地址](https://zyrrz.liulianyunaff.com/#/?code=Y6A1M1MN)
 - 7 折优惠券：`ll88`
 
 > **开业时间：** 以官网实时展示为准  
@@ -318,7 +318,7 @@
 
 #### 官网：
 
-- [云界线官网地址](https://spoo.me/Xuph6b)
+- [云界线官网地址](https://fugui0077.yunjiexianaff.com/#/?code=FVkiFyAx)
 - 7 折优惠券：`yjx888`
 
 > **开业时间：** 以官网实时展示为准  
@@ -369,7 +369,7 @@
 
 #### 官网：
 
-- [闪电鼠官网地址](https://spoo.me/4JFOTo)
+- [闪电鼠官网地址](https://fugui0077.shandianshuaff.com/#/?code=KSByEAn9)
 - 7 折优惠券：`sd88`（仅限月付）
 
 > **开业时间：** 以官网实时展示为准  
@@ -418,7 +418,7 @@
 
 #### 官网：
 
-- [环球梯官网地址](https://spoo.me/e5HqsUt)
+- [环球梯官网地址](https://fugui0077.huanqiutiaff.com/#/?code=rJyQn4xG)
 - 8 折优惠券：`HQ66`
 
 > **开业时间：** 以官网实时展示为准  
