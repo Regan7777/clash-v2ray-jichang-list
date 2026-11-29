@@ -23,7 +23,7 @@
   - [一、神行加速（主力三网优化｜综合主力首选）](#jichang-1)
   - [二、大佬云（多入口稳健｜99.9% SLA 商务办公）](#jichang-2)
   - [三、榴莲云（流媒体解锁｜不限设备家庭共享）](#jichang-3)
-  - [四、云界线（高性价比中转｜券后 13.92 元）](#jichang-4)
+  - [四、云界线（高性价比中转｜晚高峰稳定）](#jichang-4)
   - [五、闪电鼠（按量计费｜原生双 ISP 住宅出口）](#jichang-5)
   - [六、环球梯（多线智能集群｜8 档周期与按量包）](#jichang-6)
 - [自建 VPS 补充建议](#vps)
@@ -145,7 +145,7 @@
 | **神行加速** | 全能主力首选 | 多地 BGP 优化传输 (1x 倍率) | VLESS（支持通用订阅，亦提供官方端 / Nextin `sxjs`） | ChatGPT / Claude / Netflix / Disney+ | **¥19.88/100G月**（年付¥96；按量¥99起） | 不限 | [查看](#jichang-1) |
 | **大佬云** | 99.9% SLA 商务办公 | 华东/华南 BGP 多入口容灾 (1x 倍率) | VLESS（支持 Clash / Shadowrocket / 软路由） | ChatGPT / Claude / Netflix / Disney+ | **¥19.99/100G月**（年付¥96；按量¥268起） | 不限 | [查看](#jichang-2) |
 | **榴莲云** | 多设备家庭合租优选 | 国内 BGP 多线优化 (1x 倍率) | 支持 Clash / Shadowrocket 等通用订阅 | ChatGPT / Claude / Netflix / Disney+ | **¥15.00/50G月**（年付¥96；按量¥99起） | 不限 | [查看](#jichang-3) |
-| **云界线** | 48.88 元按量 / 券后 13.92 元 | 华东/华南 BGP 聚合优化 (1x 倍率) | 支持 Clash / Shadowrocket 等通用订阅 | ChatGPT / Claude / Netflix / TikTok | **¥19.88/100G月**（年付¥96；按量¥48.88起） | 不限 | [查看](#jichang-4) |
+| **云界线** | 高性价比中转｜晚高峰稳定 | 华东/华南 BGP 聚合优化 (1x 倍率) | 支持 Clash / Shadowrocket 等通用订阅 | ChatGPT / Claude / Netflix / TikTok | **¥19.88/100G月**（年付¥96；按量¥48.88起） | 不限 | [查看](#jichang-4) |
 | **闪电鼠** | 原生双 ISP 住宅出口 | 多线优化传输 + 双 ISP 出口 (1x 倍率) | 电脑/手机/路由器通用（亦提供官方端 + Nextin `sds`） | ChatGPT / Claude / TikTok / 跨境平台 | **¥19.88/100G月**（年付¥96；按量¥198起） | 不限 | [查看](#jichang-5) |
 | **环球梯** | 8 档周期 + 4 款按量包 | 三网智能 BGP 优化集群 (1x 倍率) | 全平台客户端通用（亦提供官方端 + Nextin `hqt`） | ChatGPT / Claude / Netflix / Disney+ | **¥15.00/50G月**（年付¥96；按量¥39起） | 不限 | [查看](#jichang-6) |
 
