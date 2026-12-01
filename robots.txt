@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://regan7777.github.io/clash-v2ray-jichang-list/sitemap.xml

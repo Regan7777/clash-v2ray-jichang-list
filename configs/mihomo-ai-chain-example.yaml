@@ -1,0 +1,76 @@
+# Mihomo (Clash.Meta) 链式代理与 AI 固定分流示例配置
+# 说明：
+# 1. 本配置仅作为技术结构参考，请勿直接填入未知来源的敏感信息。
+# 2. 链式代理（dialer-proxy）用于将“高速中转入口”串联至“干净原生/住宅落地”，
+#    避免直接用自动测速（url-test）跑 AI 服务导致出口 IP 频繁跳变触发风控。
+
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+
+dns:
+  enable: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  fallback:
+    - https://dns.google/dns-query
+    - https://cloudflare-dns.com/dns-query
+
+proxies:
+  # 示例前置入口节点（如低延迟专线 / 中转节点）
+  - name: "Transit-Entry"
+    type: vless
+    server: example-transit.invalid
+    port: 443
+    uuid: "00000000-0000-0000-0000-000000000000"
+    tls: true
+    servername: example-transit.invalid
+    network: tcp
+    client-fingerprint: chrome
+
+  # 示例后置落地节点（如原生双 ISP 住宅 IP，通过 dialer-proxy 走前置入口）
+  - name: "Clean-ISP-Landing"
+    type: socks5
+    server: example-landing.invalid
+    port: 1080
+    username: "user"
+    password: "password"
+    dialer-proxy: "Transit-Entry"
+
+proxy-groups:
+  # 日常代理组：可按需切换或测速
+  - name: "PROXY"
+    type: select
+    proxies:
+      - "Transit-Entry"
+      - "DIRECT"
+
+  # AI 专用固定分组：建议手动锁定单一干净地区，不要使用 url-test 自动切换
+  - name: "AI-Services"
+    type: select
+    proxies:
+      - "Clean-ISP-Landing"
+      - "Transit-Entry"
+
+rules:
+  # OpenAI / ChatGPT
+  - DOMAIN-SUFFIX,openai.com,AI-Services
+  - DOMAIN-SUFFIX,chatgpt.com,AI-Services
+  - DOMAIN-SUFFIX,oaistatic.com,AI-Services
+  - DOMAIN-SUFFIX,oaiusercontent.com,AI-Services
+  # Anthropic / Claude
+  - DOMAIN-SUFFIX,anthropic.com,AI-Services
+  - DOMAIN-SUFFIX,claude.ai,AI-Services
+  # Google Gemini
+  - DOMAIN-SUFFIX,gemini.google.com,AI-Services
+  - DOMAIN-SUFFIX,generativelanguage.googleapis.com,AI-Services
+  - DOMAIN-SUFFIX,aistudio.google.com,AI-Services
+  # 本地与局域网直连
+  - GEOIP,LAN,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT
+  - MATCH,PROXY
